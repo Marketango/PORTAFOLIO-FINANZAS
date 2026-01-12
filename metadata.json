@@ -1,0 +1,5 @@
+{
+  "name": "PortfolioCOP - Inversiones Colombia",
+  "description": "Control de portafolio de inversiones personal adaptado al mercado colombiano (COP/USD) con cálculo de costo promedio ponderado y doble volatilidad.",
+  "requestFramePermissions": []
+}
